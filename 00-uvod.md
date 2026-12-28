@@ -34,7 +34,7 @@ Spolu **32 jednotiek v 2 kapitolách**. Pri každej jednotke je uvedené doslovn
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (HTML verzie s overeným odtlačkom SHA-256) bez ručných zásahov. Výklad vychádza výlučne zo samotného textu zákona a jeho poznámok pod čiarou, bez komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie**; literatúra sa necituje. Iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza zdroj.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (HTML verzie s overeným odtlačkom SHA-256) bez ručných zásahov. Výklad vychádza výlučne zo samotného textu zákona a jeho poznámok pod čiarou, bez komerčných právnych databáz. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)**; literatúra sa necituje. Iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza zdroj.
 
 ## Licencia a výhrada
 

@@ -17,7 +17,11 @@ Pozri [INDEX.md](INDEX.md) — prehľad kapitol. Systematika zákona a členenie
 
 ## Metóda
 
-Doslovné znenie bolo **strojovo** prevzaté z oficiálneho portálu Slov-Lex (HTML verzie s overeným odtlačkom SHA-256), bez ručných úprav a bez skracovania; poznámky pod čiarou sú uvedené pri príslušných ustanoveniach. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára; literatúra sa necituje.
+Doslovné znenie bolo **strojovo** prevzaté z oficiálneho portálu Slov-Lex (HTML verzie s overeným odtlačkom SHA-256), bez ručných úprav a bez skracovania; poznámky pod čiarou sú uvedené pri príslušných ustanoveniach. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára; literatúra sa necituje.
+
+## Judikatúra
+
+Ku komentovaným ustanoveniam je doplnený výber judikatúry z miestnych zdrojov (rozhodnutia Najvyššieho súdu SR a Najvyššieho správneho súdu SR): spisová značka, dátum, odkaz na plný text a doslovná citácia z odôvodnenia. Prehľad všetkých citovaných rozhodnutí: [judikatura/README.md](judikatura/README.md). Právne zásady a judikatúrne tézy podľa ustanovení: [ZASADY.md](ZASADY.md).
 
 ## Licencia
 

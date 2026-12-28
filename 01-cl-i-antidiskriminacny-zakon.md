@@ -36,6 +36,11 @@ Odsek 2 ukladá prihliadať na dobré mravy „na účely rozšírenia ochrany p
 
 Príklad: Prenajímateľ odmietne uzavrieť zmluvu so záujemcom preto, že je poberateľom dávky v hmotnej núdzi. Hoci nejde o výslovne uvedený dôvod, posúdi sa ako „sociálny pôvod“ alebo „iné postavenie“; o diskrimináciu podľa zákona pôjde, ak ide o poskytovanie bývania verejnosti podľa § 5 ods. 2 písm. d).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/99/2022](https://obcan.justice.sk/content/public/item/0545e623-568f-42bc-b67e-fd6fba36a740) — 18. 12. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-99-2022.md)
+  > „V neposlednom rade možno ochranu ženy (z dôvodu zákazu diskriminácie z dôvodu pohlavia) vyvodiť z ustanovenia § 2 zákona č. 365/2004 Z. z. dopadajúceho na všetky oblasti právnych vzťahov; zákaz diskriminácie sa premieta do všeobecného kódexu pracovného práva (čl. 6, § 13 ods. 1, ods. 2 Zákonníka práce).“
+
 ### § 2a
 
 **Znenie predpisu:**
@@ -87,6 +92,13 @@ Obťažovanie (ods. 4) a sexuálne obťažovanie (ods. 5) nevyžadujú porovnani
 Odsek 9 rozširuje ochranu na právnické osoby, ktoré môžu byť diskriminované „sprostredkovane“ – pre chránenú charakteristiku svojich členov, spoločníkov, akcionárov, členov orgánov, zamestnancov či osôb konajúcich v ich mene. Odsek 10 zakazuje, aby odmietnutie alebo strpenie diskriminácie ovplyvnilo ďalšie zaobchádzanie s osobou; ide o typickú ochranu obete obťažovania pred následnými odvetami. Odsek 11 spresňuje vybrané dôvody: k pohlaviu priraďuje tehotenstvo, materstvo a pohlavnú či rodovú identifikáciu; pri rase, etnickom pôvode a náboženstve zakotvuje diskrimináciu „asociáciou“ (pre vzťah k osobe s danou charakteristikou) a chráni aj osoby bez vyznania; pri zdravotnom postihnutí zahŕňa aj predchádzajúce postihnutie a domnelé postihnutie podľa vonkajších príznakov. Posledné súvisí so všeobecným pravidlom § 3 ods. 3, podľa ktorého nezáleží na tom, či dôvod vychádzal zo skutočnosti alebo z mylnej domnienky.
 
 Príklad: Zamestnávateľ zavedie pravidlo, že na povýšenie sa môžu prihlásiť len zamestnanci s nepretržitým plným úväzkom za posledné tri roky. Pravidlo je neutrálne, ale fakticky môže vylúčiť najmä osoby, ktoré sa vrátili z rodičovských povinností. Pôjde o nepriamu diskrimináciu, ak zamestnávateľ nepreukáže, že kritérium sleduje oprávnený záujem a je primerané a nevyhnutné.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/15/2025](https://obcan.justice.sk/content/public/item/616b0f52-2a03-48b3-a153-a9451e00b725) — 20. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-15-2025.md)
+  > „Ďalšou formou diskriminácie je neoprávnený postih podľa § 2a ods. 8 cit. zákona, ktorý však má význam len vtedy, ak k nemu došlo kvôli domáhaniu sa ochrany pred diskrimináciou, účasti na takomto konaní alebo sťažnosti na diskriminácie.“
+  >
+  > „O priamej alebo nepriamej diskriminácii možno hovoriť vtedy, ak existuje rozdiel v (potenciálnom) zaobchádzaní s dvoma odlišnými osobami.“
 
 ### § 3
 
@@ -354,6 +366,13 @@ Odsek 3 upravuje náhradu nemajetkovej ujmy v peniazoch ako subsidiárny nárok 
 
 Príklad: Uchádzačka o zamestnanie je na pohovore otázaná na plánované tehotenstvo a následne odmietnutá. Môže žalovať o ospravedlnenie (primerané zadosťučinenie) a, ak bol zásah do jej dôstojnosti závažný, aj o náhradu nemajetkovej ujmy v peniazoch; nárok na náhradu škody (napr. ušlého zárobku) môže uplatniť popri tom podľa osobitných predpisov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/205/2019](https://www.nsud.sk/data/att/0b9/638652.ce7035.pdf) — 29. 3. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-205-2019.md)
+  > „Vzhľadom k tomu, že žalobkyňa ako dominus litis určuje svojím žalobným návrhom, čo bude predmetom konania, nemôže súd v rozpore s vôľou žalobkyne prekvalifikovať uplatnený žalobný nárok na iný. Pokiaľ teda zákon č. 365/2004 Z. z. umožňuje uplatnenie rôznych druhov žalobných nárokov, je len vecou žalobcu, ktorý prostriedok ochrany svojich práv zvolí. Súd síce môže žalobný nárok posúdiť aj podľa iných zákonných ustanovení v zmysle zásady iura novit curia, avšak len na základe skutkových okolností tvrdených žalobcom.“
+- *NS SR* [5Cdo/173/2013](https://www.nsud.sk/data/att/eb4/620018.5065c5.pdf) — 4. 2. 2015, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-173-2013.md)
+  > „Uvedené logicky vyplýva aj z toho, že účelom primeraného zadosťučinenia, s ohľadom na znenie odseku 3 ustanovenia § 9 citovaného zákona zakotvujúceho nemajetkovú ujmu, má byť istá forma satisfakcie za nemajetkové ujmy, ktoré ako dôsledok diskriminácie nenastali u dotknutej osoby v jej majetkovej sfére, t.j. napríklad aj platovej ako je to v prejednávanej veci, ale zasiahli osobnostné práva fyzickej osoby, akými sú právo na česť, dôstojnosť či iné čiastkové osobnostné práva.“
+
 ### § 9a
 
 **Znenie predpisu:**
@@ -405,6 +424,11 @@ Odsek 2 upravuje presun dôkazného bremena, ktorý je najvýznamnejším proces
 Odsek 3 odkazuje subsidiárne na Občiansky súdny poriadok, ak zákon neustanovuje inak. Konsolidované znenie tento odkaz zachováva; pri aplikácii ho treba chápať ako odkaz na všeobecnú procesnú úpravu civilného súdneho konania, ktorá je účinná v čase konania. Osobitné pravidlá tohto zákona (dôkazné bremeno, zastúpenie podľa § 10, aktívna legitimácia podľa § 9a) majú pred všeobecnou úpravou prednosť.
 
 Príklad: Zamestnanec preukáže, že ako jediný zo svojho tímu nedostal ročnú odmenu, krátko potom, čo oznámil zamestnávateľovi svoju sexuálnu orientáciu. Tieto skutočnosti zakladajú dôvodný predpoklad diskriminácie; zamestnávateľ musí preukázať objektívne kritériá, podľa ktorých odmenu neposkytol.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/121/2018](https://www.nsud.sk/data/att/6f3/513765.27131e.pdf) — 29. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-121-2018.md)
+  > „Pokiaľ dovolateľka namietala nesprávnu aplikáciu ustanovenia § 11 ods. 2 zákona č. 365/2004 Z. z. … treba uviesť, že citované ustanovenie predstavuje zásadnú odchýlku konania vo veciach porušenia zásady rovnakého zaobchádzania v oblasti dokazovania. Žalobca je v tomto konaní povinný tvrdiť rozhodujúce skutočnosti o porušení zásady rovnakého zaobchádzania (tvrdiť a preukázať rozdiel v zaobchádzaní s inou porovnateľnou osobou, ktorá je alebo by mohla byť na rovnakej pozícii ako žalobca), a tiež označiť a ak je to možné aj predložiť dôkazy preukazujúce jeho tvrdenia.“
 
 ### § 12
 
