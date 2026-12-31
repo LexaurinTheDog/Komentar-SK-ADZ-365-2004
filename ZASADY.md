@@ -33,5 +33,5 @@ Vyťažených bolo 5 judikatúrnych téz z 5 miestnych rozhodnutí.
 
 ### [§ 11](01-cl-i-antidiskriminacny-zakon.md)
 
-- *NS SR* [6Cdo/121/2018](judikatura/NS-SR-6Cdo-121-2018.md) ([plný text](https://www.nsud.sk/data/att/6f3/513765.27131e.pdf)) — 29. 4. 2020, rozsudok, citovaná pasáž
+- *NS SR* [6Cdo/121/2018](judikatura/NS-SR-6Cdo-121-2018.md) ([plný text](https://www.nsud.sk/data/att/6f3/513765.27131e.pdf)) — 29. 4. 2020, uznesenie, citovaná pasáž
   > „Pokiaľ dovolateľka namietala nesprávnu aplikáciu ustanovenia § 11 ods. 2 zákona č. 365/2004 Z. z. … treba uviesť, že citované ustanovenie predstavuje zásadnú odchýlku konania vo veciach porušenia zásady rovnakého zaobchádzania v oblasti dokazovania. Žalobca je v tomto konaní povinný tvrdiť rozhodujúce skutočnosti o porušení zásady rovnakého zaobchádzania (tvrdiť a preukázať rozdiel v zaobchádzaní s inou porovnateľnou osobou, ktorá je alebo by mohla byť na rovnakej pozícii ako žalobca), a tiež označiť a ak je to možné aj predložiť dôkazy preukazujúce jeho tvrdenia.“

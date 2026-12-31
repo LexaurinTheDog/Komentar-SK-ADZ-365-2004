@@ -8,7 +8,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 5 rozhodnutí, 
 |---|---|---|---|---|---|
 | NS SR | [2Cdo/99/2022](NS-SR-2Cdo-99-2022.md) | 18. 12. 2024 | uznesenie | § 2 | [NS-SR-2Cdo-99-2022.md](NS-SR-2Cdo-99-2022.md) |
 | NS SR | [5Cdo/173/2013](NS-SR-5Cdo-173-2013.md) | 4. 2. 2015 | uznesenie | § 9 | [NS-SR-5Cdo-173-2013.md](NS-SR-5Cdo-173-2013.md) |
-| NS SR | [6Cdo/121/2018](NS-SR-6Cdo-121-2018.md) | 29. 4. 2020 | rozsudok | § 11 | [NS-SR-6Cdo-121-2018.md](NS-SR-6Cdo-121-2018.md) |
+| NS SR | [6Cdo/121/2018](NS-SR-6Cdo-121-2018.md) | 29. 4. 2020 | uznesenie | § 11 | [NS-SR-6Cdo-121-2018.md](NS-SR-6Cdo-121-2018.md) |
 | NS SR | [8Cdo/205/2019](NS-SR-8Cdo-205-2019.md) | 29. 3. 2021 | uznesenie | § 9 | [NS-SR-8Cdo-205-2019.md](NS-SR-8Cdo-205-2019.md) |
 | NSS SR | [6Ssk/15/2025](NSS-SR-6Ssk-15-2025.md) | 20. 11. 2025 | rozsudok | § 2a | [NSS-SR-6Ssk-15-2025.md](NSS-SR-6Ssk-15-2025.md) |
 
