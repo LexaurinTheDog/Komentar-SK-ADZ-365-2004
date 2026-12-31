@@ -427,7 +427,7 @@ Príklad: Zamestnanec preukáže, že ako jediný zo svojho tímu nedostal ročn
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [6Cdo/121/2018](https://www.nsud.sk/data/att/6f3/513765.27131e.pdf) — 29. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-121-2018.md)
+- *NS SR* [6Cdo/121/2018](https://www.nsud.sk/data/att/6f3/513765.27131e.pdf) — 29. 4. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-121-2018.md)
   > „Pokiaľ dovolateľka namietala nesprávnu aplikáciu ustanovenia § 11 ods. 2 zákona č. 365/2004 Z. z. … treba uviesť, že citované ustanovenie predstavuje zásadnú odchýlku konania vo veciach porušenia zásady rovnakého zaobchádzania v oblasti dokazovania. Žalobca je v tomto konaní povinný tvrdiť rozhodujúce skutočnosti o porušení zásady rovnakého zaobchádzania (tvrdiť a preukázať rozdiel v zaobchádzaní s inou porovnateľnou osobou, ktorá je alebo by mohla byť na rovnakej pozícii ako žalobca), a tiež označiť a ak je to možné aj predložiť dôkazy preukazujúce jeho tvrdenia.“
 
 ### § 12
